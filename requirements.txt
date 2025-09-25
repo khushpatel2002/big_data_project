@@ -1,0 +1,15 @@
+mlcroissant
+pandas
+kagglehub
+numpy
+matplotlib
+seaborn
+scikit-learn
+pyarrow
+plotly
+jupyter
+notebook
+tqdm
+xgboost
+lightgbm
+imbalanced-learn
